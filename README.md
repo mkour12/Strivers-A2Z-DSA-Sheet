@@ -1,5 +1,4 @@
 # Strivers-A2Z-DSA-Sheet
-# Striver's A2Z DSA Sheet – Java
 
 My solutions to the problems from Striver's A2Z DSA Sheet implemented in Java.
 
